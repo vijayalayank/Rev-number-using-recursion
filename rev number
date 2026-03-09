@@ -1,0 +1,16 @@
+
+
+def rev(N):
+    count = len(str(N))
+    return helper(N,count)
+    
+def helper(N,count):
+    if N%10==N:
+        return N
+    rem = N%10
+    return rem * pow(10,count-1) + helper(N//10,count-1)
+
+N=1221
+
+
+print(rev(N) == N)
